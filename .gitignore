@@ -1,0 +1,17 @@
+# Environment / secrets
+.env
+*.env
+*api_key*
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
